@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Aeon's Path 公式サイト</title>
-<meta name="description" content="星の列車に乗って、いくつもの銀河を旅する。マインクラフト統合版で遊べる、物語が続いていくアクションRPG。第一章から第三章まで、2027年1月1日に正式リリース。">
+<meta name="description" content="星の列車に乗って、いくつもの銀河を旅する。マインクラフト統合版で遊べる、物語が続いていくアクションRPG。第一章から第三章まで、2027年1月15日に正式リリース。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Aeon's Path 公式サイト">
-<meta property="og:description" content="星の列車で旅する、マインクラフト統合版のアクションRPG。第三章「止まった季節の王国」まで、2027年1月1日に正式リリース。">
+<meta property="og:description" content="星の列車で旅する、マインクラフト統合版のアクションRPG。第三章「止まった季節の王国」まで、2027年1月15日に正式リリース。">
 <meta property="og:image" content="https://aeonspath.github.io/media/poster.jpg">
 <meta property="og:url" content="https://aeonspath.github.io/">
 <meta name="twitter:card" content="summary_large_image">
@@ -159,7 +159,7 @@ footer{padding:40px max(5vw,16px);border-top:1px solid var(--line);color:var(--m
       <h1 class="ttl">Aeon's Path</h1>
       <p class="sub">星の列車に乗って、いくつもの銀河を旅する。<br>マインクラフト統合版で遊べる、物語が続いていくアクションRPG。</p>
       <div class="tick" role="timer" aria-live="off">
-        <small>正式リリース 2027年1月1日まで</small>
+        <small>正式リリース 2027年1月15日まで</small>
         <span id="cd-d">--</span><span id="cd-h">--</span><span id="cd-m">--</span><span id="cd-s">--</span>
       </div>
       <div class="btns">
@@ -207,7 +207,7 @@ footer{padding:40px max(5vw,16px);border-top:1px solid var(--line);color:var(--m
     <div class="stations">
       <div class="st rv"><em>第一章</em><h3>星墜の夜</h3><p>星の落ちた場所で目を覚まし、灯守の里から旅が始まる。星見の塔、囁きの森、沈んだ坑道、崩れた砦、霧の湿原へ。</p></div>
       <div class="st rv"><em>第二章</em><h3>星を呼ぶ者</h3><p>星わたりの街カナタから、氷の霜嶺、遺都と砂漠、潮騒の海、空の浮島へ。星祭りの夜にたどり着くまでの大冒険。</p></div>
-      <div class="st next rv"><em>第三章　1月1日から</em><h3>止まった季節の王国</h3><p>時計の都クロノーラは、季節が止まったまま。春・夏・秋・冬、四つの鐘をめぐる六つの幕。鐘を鳴らすかどうかは、あなたが決める。</p></div>
+      <div class="st next rv"><em>第三章　1月15日から</em><h3>止まった季節の王国</h3><p>時計の都クロノーラは、季節が止まったまま。春・夏・秋・冬、四つの鐘をめぐる六つの幕。鐘を鳴らすかどうかは、あなたが決める。</p></div>
     </div>
   </div>
 </section>
@@ -289,7 +289,7 @@ footer{padding:40px max(5vw,16px);border-top:1px solid var(--line);color:var(--m
     <ol class="sched">
       <li><time>12月15日</time><div><h3>紹介動画を公開</h3><p>街並み、風景、モンスターとの戦い、ボス戦をまとめた映像をお届けします。</p></div></li>
       <li><time>12月16日〜</time><div><h3>ショート動画を毎日投稿</h3><p>スキルやボス、遺物などを一本ずつ紹介していきます。</p></div></li>
-      <li><time>2027年1月1日</time><div><h3>正式リリース</h3><p>サーバーを開いて、旅が始まります。第一章から第三章まで、最初から遊べます。</p></div></li>
+      <li><time>2027年1月15日</time><div><h3>正式リリース</h3><p>サーバーを開いて、旅が始まります。第一章から第三章まで、最初から遊べます。</p></div></li>
       <li><time>リリース後</time><div><h3>アップデートを順次公開</h3><p>遊べることを少しずつ増やしていきます。アップデート情報はDiscordとこのページでお知らせします。</p></div></li>
     </ol>
   </div>
@@ -436,7 +436,7 @@ document.documentElement.classList.add("js");
     location.href = SUPPORT.url;
   });
 
-  const target = Date.parse("2027-01-01T00:00:00+09:00");
+  const target = Date.parse("2027-01-15T00:00:00+09:00");
   const ids = ["d", "h", "m", "s"].map(k => document.getElementById("cd-" + k));
   const units = ["日", "時間", "分", "秒"];
   const pad = n => String(n).padStart(2, "0");
@@ -485,7 +485,7 @@ document.documentElement.classList.add("js");
     { k: ["無料", "タダ", "料金", "お金かかる", "値段"],
       a: "Aeon's Path は無料でお遊びいただけます。ゲーム機でのオンラインプレイには、各機種のオンライン加入サービスが必要な場合がございます。" },
     { k: ["第三章", "3章", "三章", "第二章", "2章", "二章", "続き", "新章"],
-      a: "第三章「止まった季節の王国」は、季節が止まった時計の都クロノーラが舞台でございます。春・夏・秋・冬、四つの鐘をめぐる物語で、鐘を鳴らすかどうかはご自身で決めていただきます。2027年1月1日の正式リリースから、第一章から第三章まで最初から遊べます。" },
+      a: "第三章「止まった季節の王国」は、季節が止まった時計の都クロノーラが舞台でございます。春・夏・秋・冬、四つの鐘をめぐる物語で、鐘を鳴らすかどうかはご自身で決めていただきます。2027年1月15日の正式リリースから、第一章から第三章まで最初から遊べます。" },
     { k: ["釣り", "魚", "釣竿", "釣り竿", "竿"],
       a: "釣り竿は、第二章の霜嶺で湖のそばにいるハルクさんの依頼を終えるともらえます。水に向かって竿を使い、「！」が出たらすぐにもう一度使うと釣れます。場所ごとに釣れる魚がちがい、全部で17種類。釣った魚は魚料理に使えます。" },
     { k: ["ワープ", "道標", "テレポート", "移動"],
@@ -495,7 +495,7 @@ document.documentElement.classList.add("js");
     { k: ["募集", "パーティ", "固定", "野良"],
       a: "メニューの「仲間」から「パーティ募集」を開くと、募集を出したり、ほかの方の募集に入ったりできます。募集は15分で消え、出すとオンラインの皆さまにお知らせが届きます。" },
     { k: ["いつ", "リリース", "開始", "公開日", "始まる"],
-      a: "正式リリースは2027年1月1日を予定しております。第一章から第三章まで、最初から遊べます。12月15日には紹介動画を公開し、その後もショート動画を毎日お届けする予定です。" },
+      a: "正式リリースは2027年1月15日を予定しております。第一章から第三章まで、最初から遊べます。12月15日には紹介動画を公開し、その後もショート動画を毎日お届けする予定です。" },
     { k: ["ラグ", "重い", "カクつく", "カクカク", "遅い", "落ちる"],
       a: "ご迷惑をおかけしております。演出の多い場面では、機種によって動作が重くなることがございます。描画距離を下げると改善する場合がございます。続くようでしたら、時間帯と場所を添えてDiscordでお知らせください。" },
     { k: ["初心者", "最初", "はじめて", "初めて", "何をすれば", "なにすれば", "始め方"],
